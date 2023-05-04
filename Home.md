@@ -1,5 +1,5 @@
-<h2 align="center">                                  ← id attribute is missing!
-    <a href="#">                                     ← anchor is empty!
+<h2 align="center">
+    <a href="#">
         Second-level heading
     </a>
 </h2>
